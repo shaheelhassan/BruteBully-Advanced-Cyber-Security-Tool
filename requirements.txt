@@ -1,0 +1,7 @@
+customtkinter
+psutil
+GPUtil
+numpy
+screeninfo
+Pillow
+pypdf
